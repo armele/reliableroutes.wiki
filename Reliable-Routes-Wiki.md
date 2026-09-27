@@ -1,9 +1,13 @@
 Reliable Routes gives a handful of tools to players to help MineColonies citizens stay out of where they don't belong - and take logical paths (like bridges) over obstacles (like rivers).
 
-## Forbidden Ground
+## New Domum Ornamentum Recipes
+**Routing Blocks** are the main tool by which paths are influenced.
+<img width="498" height="212" alt="image" src="https://github.com/user-attachments/assets/cd3a19ca-5bb8-42e3-b6b3-a6dd6328a3fd" />
+
+### Forbidden Ground
 Two new Domum Ornamentum recipes allow various materials to be used as "Forbidden Ground" - citizens will not cross these blocks.
 
-## Reliable Routes Roads
+### Reliable Routes Roads
 Two new Domum Ornamentum recipes increase the variety of MineColonies-compatible pathblock designs available for your colony road network.
 
 ## Path Block Pairs
