@@ -9,5 +9,23 @@ Two new Domum Ornamentum recipes increase the variety of MineColonies-compatible
 ## Path Block Pairs
 Allow you to define a preferred crossing route within an applicable routing zone.
 
+### Routing Zone
+1. (Cyan Box): A routing zone defines the area which triggers a citizen looking for a preferred path to cross.
+2. (Paired Path Blocks): The endpoints of the preferred path across the routing zone.
+3. (Pathfinder Lens): The tool which allows you to define and see the Routing Zone and Paired Path.
+
+<img width="2711" height="1364" alt="image" src="https://github.com/user-attachments/assets/7c26a171-de07-4ab4-a128-7a1dea92c45f" />
+
+## Pathfinder Lens
+Provides a means of seeing what blocks are off limits for citizen pathing and what blocks are preferred.
+Enables the linking of Path Block Pairs and Routing zones.
+
+### Creating a Routing Zone
+* Place a Path Pair block at each end of the desired crossing.
+* Right click the Pathfinder Lens on both Path Pair blocks to connect them.
+* Right click  lens on two opposite corners of your desired Routing Zone to mark the area in which the route between the paired path blocks should apply.
+* Both endpoints must be in the same colony.
+* Crouch-use a paired endpoint to remove its zone, or crouch-use the lens in the air to clear your current selection.
+
 ## Support
 Support is through the Trade Post for MineColonies family of mods at: [Trade Post for MineColonies](https://discord.gg/bPuUbJtGDF)
