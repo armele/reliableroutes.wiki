@@ -16,6 +16,11 @@ Allow you to define a preferred crossing route within an applicable routing zone
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/7c26a171-de07-4ab4-a128-7a1dea92c45f" />
 
+4. As a result, they won't swim across a point in the Routing Zone...
+5. They'll travel the preferred path.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b778d5e6-8292-4317-b926-4843aa162f3d" />
+
 ## Pathfinder Lens
 Provides a means of seeing what blocks are off limits for citizen pathing and what blocks are preferred.
 Enables the linking of Path Block Pairs and Routing zones.
