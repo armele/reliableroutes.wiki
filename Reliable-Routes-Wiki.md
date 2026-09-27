@@ -8,3 +8,6 @@ Two new Domum Ornamentum recipes increase the variety of MineColonies-compatible
 
 ## Path Block Pairs
 Allow you to define a preferred crossing route within an applicable routing zone.
+
+## Support
+Support is through the Trade Post for MineColonies family of mods at: [Trade Post for MineColonies](https://discord.gg/bPuUbJtGDF)
