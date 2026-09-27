@@ -1,5 +1,7 @@
 Reliable Routes gives a handful of tools to players to help MineColonies citizens stay out of where they don't belong - and take logical paths (like bridges) over obstacles (like rivers).
 
+Available on CurseForge.  [Reliable Routes - A MineColonies Add-On](https://www.curseforge.com/minecraft/mc-mods/reliable-routes)
+
 ## New Domum Ornamentum Recipes
 **Routing Blocks** are the main tool by which paths are influenced.
 <img width="498" height="212" alt="image" src="https://github.com/user-attachments/assets/cd3a19ca-5bb8-42e3-b6b3-a6dd6328a3fd" />
