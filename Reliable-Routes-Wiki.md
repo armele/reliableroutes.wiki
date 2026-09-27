@@ -14,7 +14,7 @@ Allow you to define a preferred crossing route within an applicable routing zone
 2. (Paired Path Blocks): The endpoints of the preferred path across the routing zone.
 3. (Pathfinder Lens): The tool which allows you to define and see the Routing Zone and Paired Path.
 
-<img width="2711" height="1364" alt="image" src="https://github.com/user-attachments/assets/7c26a171-de07-4ab4-a128-7a1dea92c45f" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/7c26a171-de07-4ab4-a128-7a1dea92c45f" />
 
 ## Pathfinder Lens
 Provides a means of seeing what blocks are off limits for citizen pathing and what blocks are preferred.
