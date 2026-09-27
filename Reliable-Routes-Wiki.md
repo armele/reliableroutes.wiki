@@ -46,5 +46,9 @@ Enables the linking of Path Block Pairs and Routing zones.
 * Both endpoints must be in the same colony.
 * Crouch-use a paired endpoint to remove its zone, or crouch-use the lens in the air to clear your current selection.
 
+### Highlighting
+Visualize pathing impact of blocks while holding the Pathfinder Lens.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/139e850f-afee-4372-9554-34e5c63e6569" />
+
 ## Support
 Support is through the Trade Post for MineColonies family of mods at: [Trade Post for MineColonies](https://discord.gg/bPuUbJtGDF)
