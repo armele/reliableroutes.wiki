@@ -6,9 +6,13 @@ Reliable Routes gives a handful of tools to players to help MineColonies citizen
 
 ### Forbidden Ground
 Two new Domum Ornamentum recipes allow various materials to be used as "Forbidden Ground" - citizens will not cross these blocks.
+* One is a visual "curb" which non-citizens can cross easily, and which you can readily see in-game.
+* The other is indistinguishable from a normal block, but will prevent citizens from traversing it. Use with care, as you could accidentally block reasonable paths unintentionally and without a clear visual clue as to why.
 
 ### Reliable Routes Roads
 Two new Domum Ornamentum recipes increase the variety of MineColonies-compatible pathblock designs available for your colony road network.
+* Roads (15/16 height blocks)
+* Stairs (15/16 height stairs)
 
 ## Path Block Pairs
 Allow you to define a preferred crossing route within an applicable routing zone.
